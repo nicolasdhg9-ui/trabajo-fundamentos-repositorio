@@ -1,8 +1,0 @@
-stateDiagram-v2
-    [*] --> EnBandeja
-    EnBandeja --> EnMano : clic sobre la pieza
-    EnMano --> EnMano : mover ratón
-    EnMano --> Colocada : clic y casillas libres
-    EnMano --> EnBandeja : clic fuera del tablero
-    EnMano --> EnMano : clic sobre casillas ocupadas
-    Colocada --> [*]
